@@ -1,4 +1,4 @@
-# SF6 Battlelog Dashboard 使い方
+# SF6 Tracker 使い方
 
 バージョン 5.3.0
 
