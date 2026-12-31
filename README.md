@@ -4,10 +4,12 @@
 
 ## ダウンロード
 
-最新版は [リリースページ](https://github.com/bivexum/sf6_dashboard_released/releases/latest) から入手できます。
+**[最新版をダウンロード](https://github.com/bivexum/sf6_dashboard_released/releases/latest/download/sf6_dashboard_bundle.zip)**
 
-- ダウンロードするのは `sf6_dashboard_bundle_vX.Y.Z.zip`（X.Y.Z は版番号）です
-- 一緒に並んでいる **Source code (zip) / Source code (tar.gz) は不要**です（GitHub が自動で付けるもので、アプリは入っていません）
+- 押すと、`sf6_dashboard_bundle.zip` のダウンロードが始まります。このリンクはいつも最新版になるので、ほかの人に教えるときにも使えます
+- 最新版の変更点は、[リリースページ](https://github.com/bivexum/sf6_dashboard_released/releases/latest) で見られます
+  - リリースページからダウンロードするときは、名前が `sf6_dashboard_bundle` で始まる zip を選んでください（版番号の付いたものと付いていないものは、どちらも同じ中身です）
+  - 一緒に並んでいる **Source code (zip) / Source code (tar.gz) は不要**です（GitHub が自動で付けるもので、アプリは入っていません）
 - すでに使っている人は、アプリ内のアップデートで更新できます（v2 系の人は一度 v3.0.0 に更新されたあと、もう一度最新版への更新が案内されます）
 - 更新の最後に「cmd.exe - アプリケーション エラー（0xc0000142）」が出てアプリが立ち上がらないことがあります（v3.0.0 以前の版から更新したとき）。更新は完了しているので、OK を押してから、いつもどおり起動してください
 
